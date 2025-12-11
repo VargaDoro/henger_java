@@ -9,8 +9,7 @@ public class LyukasMertaniHenger extends TomorHenger {
     }
 
     public LyukasMertaniHenger(double sugar, double magassag, double vastagsag) {
-        super(sugar, magassag);
-        this.vastagsag = vastagsag;
+        this(sugar, magassag, 1, vastagsag);
     }
 
     public double getVastagsag() {

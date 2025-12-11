@@ -9,7 +9,7 @@ public class TomorHenger extends MertaniHenger {
     }
 
     public TomorHenger(double sugar, double magassag) {
-        super(sugar, magassag);
+        this(sugar, magassag, 1);
     }
 
     public double getFajsuly() {
