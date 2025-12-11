@@ -18,7 +18,8 @@ public class LyukasMertaniHenger extends TomorHenger {
 
     @Override
     public double terfogat() {
-        return super.terfogat();
+        MertaniHenger belso = new MertaniHenger(this.getSugar()-this.vastagsag, this.getMagassag());
+        return super.terfogat()-belso.terfogat();
     }
 
     @Override

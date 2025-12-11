@@ -28,11 +28,12 @@ public class Main {
         //MertaniHenger mh1 = new MertaniHenger(1,1);
         MertaniHenger mh2 = new MertaniHenger(2,2);
         MertaniHenger th = new TomorHenger(1,2, 2);
-        MertaniHenger ly = new LyukasMertaniHenger(1,1,0.3, 0.5);
+        MertaniHenger ly = new LyukasMertaniHenger(1,1,0.3, 2);
         hengerek.add(/*mh1*/new MertaniHenger(1,2));
         hengerek.add(mh2);
         hengerek.add(th);
         hengerek.add(ly);
+        System.out.println("V: " + ly.terfogat());
         int db = MertaniHenger.getHengerDarab();
 
         System.out.printf("Hengerek: %d db: \n",db);
