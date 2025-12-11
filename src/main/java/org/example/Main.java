@@ -1,6 +1,8 @@
 package org.example;
 
+import modell.LyukasMertaniHenger;
 import modell.MertaniHenger;
+import modell.TomorHenger;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -11,6 +13,7 @@ public class Main {
     private List<MertaniHenger> hengerek;
 
     public Main() {
+        hengerek = new ArrayList<>();
     }
 
     public double atlagTerfogat(){
@@ -22,8 +25,22 @@ public class Main {
     }
 
     public void run(){
-        atlagTerfogat();
-        csovekSulya();
+        MertaniHenger mh1 = new MertaniHenger(1,1);
+        MertaniHenger mh2 = new MertaniHenger(2,2);
+        MertaniHenger th = new TomorHenger(1,2);
+        MertaniHenger ly = new LyukasMertaniHenger(1,1,0.3);
+        hengerek.add(mh1);
+        hengerek.add(mh2);
+        hengerek.add(th);
+        hengerek.add(ly);
+        int db = MertaniHenger.getHengerDarab();
+
+        System.out.printf("Hengerek: %d db: \n",db);
+        for(MertaniHenger henger : hengerek){
+            System.out.println(henger);
+        };
+        System.out.println("Hengerek átlag térfogata: " + atlagTerfogat());
+        System.out.println("Csövek súlya: " + csovekSulya());
     }
 
     private List<MertaniHenger> lista(){
