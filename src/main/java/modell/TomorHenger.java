@@ -17,7 +17,7 @@ public class TomorHenger extends MertaniHenger {
     }
 
     public double suly(){
-        return terfogat()*getFajsuly();
+        return fajsuly*this.terfogat();
     }
 
     @Override

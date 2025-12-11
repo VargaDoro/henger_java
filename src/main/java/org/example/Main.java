@@ -17,11 +17,21 @@ public class Main {
     }
 
     public double atlagTerfogat(){
-        return 0;
+        double osszV = 0;
+        for (MertaniHenger henger: hengerek){
+            osszV += henger.terfogat();
+        }
+        return osszV / MertaniHenger.getHengerDarab();
     }
 
     public double csovekSulya(){
-        return 0;
+        double osszS = 0;
+        for (MertaniHenger henger : hengerek){
+            if (henger instanceof LyukasMertaniHenger){
+                osszS += ((LyukasMertaniHenger)henger).suly();
+            }
+        }
+        return osszS;
     }
 
     public void run(){
@@ -40,7 +50,7 @@ public class Main {
         for(MertaniHenger henger : hengerek){
             System.out.println(henger);
         };
-        System.out.println("Hengerek átlag térfogata: " + atlagTerfogat());
+        System.out.println("Hengerek átlag térfogata: " + atlagTerfogat() + ", hengerek száma : " + db);
         System.out.println("Csövek súlya: " + csovekSulya());
     }
 
