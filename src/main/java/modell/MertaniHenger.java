@@ -24,7 +24,7 @@ public class MertaniHenger {
     }
 
     public double terfogat(){
-        return this.sugar*this.sugar*Math.PI*this.magassag;
+        return Math.pow(sugar,2)*Math.PI*magassag;
     }
 
     @Override

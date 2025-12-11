@@ -24,6 +24,9 @@ public class LyukasMertaniHenger extends TomorHenger {
     @Override
     public String toString() {
         return "Cso{" +
+                "sugar= " + getSugar() +
+                "magassag= " + getMagassag() +
+                "fajsuly= " + getFajsuly() +
                 "vastagsag=" + vastagsag +
                 '}';
     }

@@ -17,12 +17,14 @@ public class TomorHenger extends MertaniHenger {
     }
 
     public double suly(){
-        return 0;
+        return terfogat()*getFajsuly();
     }
 
     @Override
     public String toString() {
         return "Tomor{" +
+                "sugar= " + getSugar() +
+                "magassag= " + getMagassag() +
                 "fajsuly=" + fajsuly +
                 '}';
     }

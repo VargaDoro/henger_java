@@ -25,11 +25,11 @@ public class Main {
     }
 
     public void run(){
-        MertaniHenger mh1 = new MertaniHenger(1,1);
+        //MertaniHenger mh1 = new MertaniHenger(1,1);
         MertaniHenger mh2 = new MertaniHenger(2,2);
-        MertaniHenger th = new TomorHenger(1,2);
-        MertaniHenger ly = new LyukasMertaniHenger(1,1,0.3);
-        hengerek.add(mh1);
+        MertaniHenger th = new TomorHenger(1,2, 2);
+        MertaniHenger ly = new LyukasMertaniHenger(1,1,0.3, 0.5);
+        hengerek.add(/*mh1*/new MertaniHenger(1,2));
         hengerek.add(mh2);
         hengerek.add(th);
         hengerek.add(ly);
